@@ -1,0 +1,1 @@
+"""Application de traitement distribué."""

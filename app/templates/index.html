@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Workers distribués</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><main><h1>Workers distribués</h1><p class="subtitle">Traitement asynchrone avec FastAPI, Redis et RQ</p>
+<section class="dashboard"><h2>Tableau de bord</h2><div id="stats" class="stats">Chargement…</div></section>
+<div class="grid"><section><h2>Redimensionner une image</h2><input id="image" type="file" accept="image/jpeg,image/png,image/webp"><button onclick="sendImage()">Envoyer la tâche</button><p id="image-result"></p><img id="preview" class="preview"></section>
+<section><h2>Vérifier des nombres premiers</h2><input id="numbers" placeholder="2, 17, 21, 97"><button onclick="sendPrimes()">Lancer les vérifications</button><pre id="prime-result"></pre></section></div></main><script src="/static/script.js"></script></body></html>
